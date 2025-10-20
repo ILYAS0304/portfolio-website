@@ -36,6 +36,12 @@ Preview the production build locally:
 npm run preview
 ```
 
+### Deploying to static hosts
+
+The Vite configuration sets `base: "./"` so the compiled assets use relative URLs. This allows the generated files in `dist` to
+work when served from a subdirectory, an object storage bucket, or any CDN that does not live at the domain root. Upload the
+contents of `dist` to your hosting provider and ensure the `index.html` file is served for the desired path.
+
 ## 🛠️ Tech Stack
 
 - [Vite](https://vitejs.dev/) for lightning-fast development
