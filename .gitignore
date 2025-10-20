@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+dist
+.vite
+.env
+npm-debug.log*
+.yarn*
+.pnpm-store
+.idea
